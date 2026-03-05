@@ -1,0 +1,6 @@
+{
+  "name": "devcontainer-gradle-scala",
+  "build": {
+    "dockerfile": "Dockerfile"
+  }
+}

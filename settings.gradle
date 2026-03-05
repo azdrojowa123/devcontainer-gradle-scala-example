@@ -1,1 +1,4 @@
 rootProject.name = 'devcontainer-gradle-scala'
+
+include 'core'
+include 'app'

@@ -24,6 +24,14 @@ dependencies {
 
     testImplementation 'org.scalatest:scalatest_3:3.2.18'
     testImplementation 'org.scalatestplus:junit-5-10_3:3.2.18.0'
+
+    scalaCompilerPlugins 'org.wartremover:wartremover_3:3.1.8'
+}
+
+tasks.withType(ScalaCompile).configureEach {
+    scalaCompileOptions.additionalParameters = [
+            '-P:wartremover:traverser:org.wartremover.warts.Unsafe'
+    ]
 }
 
 test {
